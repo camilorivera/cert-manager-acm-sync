@@ -274,6 +274,9 @@ certificates:
 | `rbac.create` | `true` | Create RBAC resources |
 | `rbac.clusterScoped` | `true` | `true` = ClusterRole (all namespaces), `false` = Role (release namespace only) |
 | `podDisruptionBudget.enabled` | `true` | Create a PodDisruptionBudget |
+| `nodeSelector` | `{}` | Pod node selector |
+| `tolerations` | `[]` | Pod tolerations |
+| `affinity` | `{}` | Pod affinity rules |
 | `certificates` | `[]` | cert-manager `Certificate` resources to create alongside the controller |
 
 ## Observability

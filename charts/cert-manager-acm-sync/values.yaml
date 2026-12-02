@@ -96,6 +96,12 @@ readinessProbe:
   initialDelaySeconds: 5
   periodSeconds: 10
 
+nodeSelector: {}
+
+tolerations: []
+
+affinity: {}
+
 podDisruptionBudget:
   enabled: true
   minAvailable: 1
