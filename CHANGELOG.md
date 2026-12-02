@@ -1,3 +1,10 @@
+# [0.9.0](https://github.com/camilorivera/cert-manager-acm-sync/compare/v0.8.1...v0.9.0) (2026-12-02)
+
+
+### Features
+
+* **chart:** add nodeSelector, tolerations and affinity values ([806b53e](https://github.com/camilorivera/cert-manager-acm-sync/commit/806b53e77e03dcfdac303adf5de113339c2b0470))
+
 ## [0.8.1](https://github.com/camilorivera/cert-manager-acm-sync/compare/v0.8.0...v0.8.1) (2026-11-13)
 
 
